@@ -48,26 +48,30 @@
     "rules": [
       {
         "clash_mode": "Direct",
+        "action": "route",
         "server": "local"
       },
       {
         "clash_mode": "Global",
+        "action": "route",
         "server": "google"
       },
       {
         "query_type": [
           "AAAA"
         ],
-        "server": "block"
+        "action": "reject"
       },
       {
         "rule_set": "geosite-cn",
+        "action": "route",
         "server": "local"
       },
       {
         "query_type": [
           "A"
         ],
+        "action": "route",
         "server": "fakeip"
       }
     ],
@@ -229,7 +233,7 @@
         "outbound": "♻️ 自动选择"
       }
     ],
-"rule_set": [
+    "rule_set": [
       {
         "type": "remote",
         "tag": "geosite-category-ads-all",
