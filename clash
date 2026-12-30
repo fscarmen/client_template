@@ -14,9 +14,6 @@ geox-url:
   geoip: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.dat"
   mmdb: "https://cdn.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.metadb"
 
-experimental:
-  ignore-resolve-fail: true
-
 sniffer:
   enable: true
   override-destination: true
